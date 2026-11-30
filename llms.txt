@@ -2,10 +2,10 @@
 > Student-run cloud computing community at Riphah International University, Sahiwal Campus (Sahiwal, Punjab, Pakistan). Also known as AWS SBG RIU Sahiwal, AWS Riphah Sahiwal and AWS Sahiwal.
 
 ## Key facts
-- First session: "AWS Starting Point", postponed; new date to be announced. Venue: University Auditorium, RIU Sahiwal. Free entry, open house.
+- Session 1: "AWS Starting Point", completed on 30 November 2026. Venue: University Auditorium, RIU Sahiwal. Free entry, open house.
 - Speaker and group leader: Muhammad Yousaf.
 - Registration: Meetup event page (https://www.meetup.com/aws-sbg-at-riphah-international-university-sahiwal-campus/events/317359073/).
-- Planned sessions: Introduction to Git and GitHub; Build with Kiro (dates to be announced).
+- Session 2: "Introduction to Git and GitHub", completed on 30 November 2026. Next planned session: Build with Kiro (date to be announced).
 - Sponsors: WakeelsApp (https://wakeels.app/), Super Crisp (https://supercrisp.com.pk/).
 - Social: Instagram (https://www.instagram.com/riphah.sbg.swl), LinkedIn (https://www.linkedin.com/company/aws-student-builder-group-riphah-sahiwal/).
 
